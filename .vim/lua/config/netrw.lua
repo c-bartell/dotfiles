@@ -1,3 +1,6 @@
+-- Netrw no longer included by default. Enable with ":plugadd netrw". Need this as well:
+vim.g.loaded_nvim_dir_plugin = 1
+
 -- Setup for 'prichrd/netrw.nvim' plugin
 
 -- require("netrw").setup({

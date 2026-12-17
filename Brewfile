@@ -1,9 +1,6 @@
 # Brewfile syntax overview: https://homebrew-file.readthedocs.io/en/latest/usage.html
 # TODO: Modularize this file using "file" syntax
 
-# For installing granted
-tap "common-fate/granted"
-
 # Official Amazon AWS command-line interface
 brew "awscli"
 # AWS-SSO
@@ -31,8 +28,6 @@ brew "gh"
 brew "git"
 # Render markdown on the CLI
 brew "glow"
-# Granted CLI for AWS SSO
-brew "granted"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Java SDK 17
@@ -72,7 +67,8 @@ brew "vint"
 # Vi 'workalike' with many additional features
 brew "vim"
 # GPU-accelerated terminal emulator
-cask "alacritty"
+# Alacritty tap is disabled cuz they don't want to pay for Apple code signing.
+# cask "alacritty"
 # Brave
 cask "brave-browser"
 # iterm2
